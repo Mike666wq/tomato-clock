@@ -2,7 +2,7 @@
   "name": "pomodoro",
   "version": "0.3.10",
   "description": "自用 Windows 桌面番茄钟",
-  "author": "小M",
+  "author": "bbben",
   "private": true,
   "main": "./out/main/index.js",
   "scripts": {
